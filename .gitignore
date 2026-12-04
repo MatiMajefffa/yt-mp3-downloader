@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+build/
+dist/
+*.spec
+*.mp3
+*.mp4
+*.webm
+*.webp
+.idea/
